@@ -10,7 +10,7 @@ UrbanStay connects travelers with curated stays and unique experiences worldwide
 
 ### 🏨 Listings & Exploration
 - **Browse & Filter**: Explore stays with category filters, dynamic pricing calculators (including tax breakdown), and full-text location search.
-- **Interactive Map View**: Visual discovery powered by Mapbox coordinates (`/listings/explore`).
+- **Interactive Map View**: Visual discovery on Leaflet maps with OpenStreetMap tiles (`/listings/explore`).
 - **Rich Media Galleries**: Multi-image uploads and responsive galleries backed by Cloudinary.
 - **Reviews & Ratings**: Transparent user feedback with 5-star rating breakdowns.
 - **Wishlist & Likes**: Save favorite properties directly to your personal profile.
@@ -52,7 +52,7 @@ UrbanStay connects travelers with curated stays and unique experiences worldwide
 | **Frontend & Templating** | EJS, EJS-Mate, Vanilla CSS, FontAwesome, JavaScript (ES6+) |
 | **Cloud Storage** | Cloudinary, Multer, Multer-Storage-Cloudinary |
 | **Payments** | Razorpay SDK |
-| **Maps** | Mapbox GL JS |
+| **Maps** | Leaflet with OpenStreetMap tiles; Nominatim geocoding |
 | **Validation & Security** | Joi, Method-Override, Connect-Flash, Cookie-Parser |
 
 ---
@@ -139,9 +139,6 @@ CLOUD_API_SECRET=your_cloudinary_api_secret
 # Razorpay (Payment Gateway)
 RAZORPAY_KEY_ID=your_razorpay_key_id
 RAZORPAY_KEY_SECRET=your_razorpay_key_secret
-
-# Mapbox (Optional for maps)
-MAP_TOKEN=your_mapbox_public_token
 ```
 
 ### 5. Seed Sample Data
